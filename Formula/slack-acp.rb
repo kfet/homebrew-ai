@@ -5,21 +5,21 @@
 class SlackAcp < Formula
   desc "Slack bot that relays each thread to a spawned ACP-speaking agent"
   homepage "https://github.com/kfet/slack-acp"
-  version "0.20.2"
+  version "0.21.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kfet/slack-acp/releases/download/v0.20.2/slack-acp-darwin-amd64"
-      sha256 "0cb03cef232c5e292262d81dee5fd25548e9a199df20449a0ea9489d2eb0bb44"
+      url "https://github.com/kfet/slack-acp/releases/download/v0.21.2/slack-acp-darwin-amd64"
+      sha256 "bda3a74e059182a2025cf5841e676503010134ba94a6aad2936c2c4812b40a4f"
 
       define_method(:install) do
         bin.install Dir["slack-acp-*"].first => "slack-acp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kfet/slack-acp/releases/download/v0.20.2/slack-acp-darwin-arm64"
-      sha256 "c92b20a6565f45b45d1ec028c2409fd323a3ab73e79814b4b530221054dbfff3"
+      url "https://github.com/kfet/slack-acp/releases/download/v0.21.2/slack-acp-darwin-arm64"
+      sha256 "b8d0318c5f2fa23bc227e8b57bf9c35b5769acf3b871a316956dd0f2fa5c4499"
 
       define_method(:install) do
         bin.install Dir["slack-acp-*"].first => "slack-acp"
@@ -29,22 +29,22 @@ class SlackAcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/slack-acp/releases/download/v0.20.2/slack-acp-linux-amd64"
-      sha256 "0b0757965371680614090a28909e9440d9bd233d074f83552de4d612e1c5222a"
+      url "https://github.com/kfet/slack-acp/releases/download/v0.21.2/slack-acp-linux-amd64"
+      sha256 "71903e796ee20904492e21251813b517d1e1ee42c3edc8071b86c202fd9e410d"
       define_method(:install) do
         bin.install Dir["slack-acp-*"].first => "slack-acp"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/slack-acp/releases/download/v0.20.2/slack-acp-linux-armv6"
-      sha256 "ef93911b19463b27855fa0f4f50b46bb320c252947fc8d83fbb04cf539edbc37"
+      url "https://github.com/kfet/slack-acp/releases/download/v0.21.2/slack-acp-linux-armv6"
+      sha256 "5f98421226bdb576338b18d8e18d819dc32129c912d51dbdb43b73113a78dfe4"
       define_method(:install) do
         bin.install Dir["slack-acp-*"].first => "slack-acp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/slack-acp/releases/download/v0.20.2/slack-acp-linux-arm64"
-      sha256 "ff8497351120585c47518fd08936ffe6c8a2c8ffd50f5ae329cfd363e4911fbc"
+      url "https://github.com/kfet/slack-acp/releases/download/v0.21.2/slack-acp-linux-arm64"
+      sha256 "5202aab1e3dc9e4a6befcbc52a1466924d5dc5fb56af51785396d27761a5948b"
       define_method(:install) do
         bin.install Dir["slack-acp-*"].first => "slack-acp"
       end
