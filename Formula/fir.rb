@@ -5,13 +5,13 @@
 class Fir < Formula
   desc "Fast, portable AI coding agent"
   homepage "https://github.com/kfet/fir"
-  version "1.88.1"
+  version "1.88.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kfet/fir-dist/releases/download/v1.88.1/fir-darwin-amd64"
-      sha256 "1dabf3b9cb5854e90ae2cb91abd9610be78811e38c30adc4500eab02fe5015c0"
+      url "https://github.com/kfet/fir-dist/releases/download/v1.88.2/fir-darwin-amd64"
+      sha256 "406c117440d0b42982b2e0f14207b84bb5a03c717d63560d503a40466eab2822"
 
       define_method(:install) do
         bin.install Dir["fir-*"].first => "fir"
@@ -20,8 +20,8 @@ class Fir < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kfet/fir-dist/releases/download/v1.88.1/fir-darwin-arm64"
-      sha256 "4b731680ec9710c4a8f871c5d4c337cfab55d36b0fe4a11fa95a8c3e95b9b27c"
+      url "https://github.com/kfet/fir-dist/releases/download/v1.88.2/fir-darwin-arm64"
+      sha256 "540b193583d405698d2487ade9f268c05f87065219f237e387b1bc12ca3fa72d"
 
       define_method(:install) do
         bin.install Dir["fir-*"].first => "fir"
@@ -33,8 +33,8 @@ class Fir < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/fir-dist/releases/download/v1.88.1/fir-linux-amd64"
-      sha256 "b17eb3d9617f4f59dca6406b8ed427cf926678c9c23d336417f37274987d43c8"
+      url "https://github.com/kfet/fir-dist/releases/download/v1.88.2/fir-linux-amd64"
+      sha256 "95d0ac920d69df509a00d913ac7f163c90d47b918386c9a327c39f8bb88f6a14"
       define_method(:install) do
         bin.install Dir["fir-*"].first => "fir"
         chmod 0755, bin/"fir"
@@ -42,8 +42,8 @@ class Fir < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/fir-dist/releases/download/v1.88.1/fir-linux-armv6"
-      sha256 "a4907b46a2f6add05d996d179bd581994349aa26ae32984e33fb5bd9212cbe54"
+      url "https://github.com/kfet/fir-dist/releases/download/v1.88.2/fir-linux-armv6"
+      sha256 "afd3163e66f6290013dfb4dade516844d8c077b6c4e942e1aa4ab8e328faa489"
       define_method(:install) do
         bin.install Dir["fir-*"].first => "fir"
         chmod 0755, bin/"fir"
@@ -51,8 +51,8 @@ class Fir < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/fir-dist/releases/download/v1.88.1/fir-linux-arm64"
-      sha256 "0f67e16d6813cf6d4d867545a795ef647593d4de3828ce445aeaf9bb55a1e8ab"
+      url "https://github.com/kfet/fir-dist/releases/download/v1.88.2/fir-linux-arm64"
+      sha256 "70bfcd639c8cbf2cd9fec5336225cc3d36a17d0b8d961b9cadc906c144dbbff5"
       define_method(:install) do
         bin.install Dir["fir-*"].first => "fir"
         chmod 0755, bin/"fir"
