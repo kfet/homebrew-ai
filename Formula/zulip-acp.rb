@@ -5,21 +5,21 @@
 class ZulipAcp < Formula
   desc "Relay between a self-hosted Zulip server and ACP-speaking agents"
   homepage "https://github.com/kfet/zulip-acp"
-  version "0.95.0"
+  version "0.95.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.0/zulip-acp-darwin-amd64"
-      sha256 "baff2e4d402f6b608dbe65ab15bb2d2031d0dcaa88a43201a8b0a818f0b37d52"
+      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.1/zulip-acp-darwin-amd64"
+      sha256 "a4eead0eacdfde6d93c620fa44aa995eb27152ba537afda16cb3b32d1136243e"
 
       define_method(:install) do
         bin.install Dir["zulip-acp-*"].first => "zulip-acp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.0/zulip-acp-darwin-arm64"
-      sha256 "66da789501ed7fe7341316c252247468a83821492f9f3dd050198de1f632ac38"
+      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.1/zulip-acp-darwin-arm64"
+      sha256 "5d6c60a6bfce2e1a5fc3eb181816ed6e2bb9b1cc62ca32e008bad4ae2c0ebf55"
 
       define_method(:install) do
         bin.install Dir["zulip-acp-*"].first => "zulip-acp"
@@ -29,22 +29,22 @@ class ZulipAcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.0/zulip-acp-linux-amd64"
-      sha256 "d9dc2ed5e74ca4690c06cf50f2f33967fbb5d5f79fd0e61f3826e5ba6d344d63"
+      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.1/zulip-acp-linux-amd64"
+      sha256 "acb4ff0c5636f01c1ae0046e6f06ac902b474e896d2f590ccc850456e2dd22ed"
       define_method(:install) do
         bin.install Dir["zulip-acp-*"].first => "zulip-acp"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.0/zulip-acp-linux-armv6"
-      sha256 "59d9c6f9d97b628cc8fcb8fcdaa8e7c3b7717f5d03525e3c3ccf1a7442cc0cb7"
+      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.1/zulip-acp-linux-armv6"
+      sha256 "76a76c99428c79498c20f6514b09782200c96522ae6cfe057bc65bc8dce49b01"
       define_method(:install) do
         bin.install Dir["zulip-acp-*"].first => "zulip-acp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.0/zulip-acp-linux-arm64"
-      sha256 "5d336609a0d0c7c8ae64f27139a8b98787db78e3b68a75924249b8b899222eae"
+      url "https://github.com/kfet/zulip-acp/releases/download/v0.95.1/zulip-acp-linux-arm64"
+      sha256 "13cf338c0cbbe30bbd1221fb47cbe89eaa1d3496720fd4cea3fdf4f8db2c5899"
       define_method(:install) do
         bin.install Dir["zulip-acp-*"].first => "zulip-acp"
       end
