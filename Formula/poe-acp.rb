@@ -5,21 +5,21 @@
 class PoeAcp < Formula
   desc "HTTP relay between Poe server bots and ACP-speaking agents"
   homepage "https://github.com/kfet/poe-acp"
-  version "0.84.0"
+  version "0.84.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kfet/poe-acp/releases/download/v0.84.0/poe-acp-darwin-amd64"
-      sha256 "8aeb0b48effbed57ea05af73113c3ffc9b1e70b4f83b77220e81199dbc278d3b"
+      url "https://github.com/kfet/poe-acp/releases/download/v0.84.1/poe-acp-darwin-amd64"
+      sha256 "e83a1f6ceca62a69ab8fc6300f6f4460d87a4b14ce354bb99dadf418dc3c675b"
 
       define_method(:install) do
         bin.install Dir["poe-acp-*"].first => "poe-acp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kfet/poe-acp/releases/download/v0.84.0/poe-acp-darwin-arm64"
-      sha256 "c08e467ea74f33091bbebb68fb65bc1cab6799c132469fe65e71c067414a4321"
+      url "https://github.com/kfet/poe-acp/releases/download/v0.84.1/poe-acp-darwin-arm64"
+      sha256 "b0777b533af5440286d41d6d717730d104066b15a94fb6d337cd4c66f5758f45"
 
       define_method(:install) do
         bin.install Dir["poe-acp-*"].first => "poe-acp"
@@ -29,22 +29,22 @@ class PoeAcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/poe-acp/releases/download/v0.84.0/poe-acp-linux-amd64"
-      sha256 "5d73b15d8e06e6195bc7a2c9f71df1856e9977eab1c299d067683a7206915093"
+      url "https://github.com/kfet/poe-acp/releases/download/v0.84.1/poe-acp-linux-amd64"
+      sha256 "7af9aa38f16f1165494ea0bcb5100c13d686a3e228e53a8759e9f5f3e3e12c04"
       define_method(:install) do
         bin.install Dir["poe-acp-*"].first => "poe-acp"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/poe-acp/releases/download/v0.84.0/poe-acp-linux-armv6"
-      sha256 "e9ba263bbe9cb6bc50fa6b796a460232332d8da5d6fb1096ca4135318082c767"
+      url "https://github.com/kfet/poe-acp/releases/download/v0.84.1/poe-acp-linux-armv6"
+      sha256 "470a3979534b8785eb77be660503275398e56a726ad83bea5254066f9986a5ed"
       define_method(:install) do
         bin.install Dir["poe-acp-*"].first => "poe-acp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kfet/poe-acp/releases/download/v0.84.0/poe-acp-linux-arm64"
-      sha256 "76b1403f4b9fd8bf17ae11bb3a3ff1b6a9e8bc64133c9bc46eff8c8c2d451ba9"
+      url "https://github.com/kfet/poe-acp/releases/download/v0.84.1/poe-acp-linux-arm64"
+      sha256 "3e5d2aed2ecc2d0ed751b566b83ac7b0b3f640b5752fee9a3c09531f45060a5d"
       define_method(:install) do
         bin.install Dir["poe-acp-*"].first => "poe-acp"
       end
